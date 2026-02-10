@@ -1,0 +1,52 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="kakgiso.MainPage"
+             BackgroundColor="#FFF0F5">
+
+    <VerticalStackLayout 
+        Padding="30"
+        Spacing="20"
+        VerticalOptions="Center">
+
+        <!-- App Title -->
+        <Label 
+            Text="Welcome to KG's Beauty Bar"
+            FontSize="28"
+            FontAttributes="Bold"
+            HorizontalOptions="Center"
+            TextColor="#8B008B"/>
+
+        <!-- Subtitle -->
+        <Label 
+            Text="Please log in"
+            FontSize="18"
+            HorizontalOptions="Center"/>
+
+        <!-- Email -->
+        <Entry 
+            x:Name="EmailEntry"
+            Placeholder="Email"
+            Keyboard="Email"/>
+
+        <!-- Password -->
+        <Entry 
+            x:Name="PasswordEntry"
+            Placeholder="Password"
+            IsPassword="True"/>
+
+        <!-- Login Button -->
+        <Button 
+            Text="Login"
+            BackgroundColor="#DA70D6"
+            TextColor="White"
+            Clicked="OnLoginClicked"/>
+
+        <!-- Message -->
+        <Label 
+            x:Name="ResultLabel"
+            HorizontalOptions="Center"
+            TextColor="Green"/>
+
+    </VerticalStackLayout>
+</ContentPage>
+
